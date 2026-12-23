@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@awesome.me/webawesome": "^3.16.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "node": "^27.0.0-alpha.0.3.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
