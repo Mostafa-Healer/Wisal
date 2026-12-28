@@ -13,91 +13,90 @@
 <body>
     
     <!-- Header - Logo - Theme - Search -->
-    <header class="w-full header">
-        <div class="secound-header h-[100%] w-[100%] bg-[#0a053b] flex">
-            <div class="Logo-theme-Left w-[20%] h-[100%] bg-[#09071e] ">
-                <img src="./src/Images/Logo.jpeg" alt="Logo" class="w-[40px] h-[40px] rounded-full">
-                <span class="text-white font-bold">WISAL</span>
-                <i class="fa-solid fa-circle-half-stroke text-white w-[30px] h-[30px]"></i>
+    <div class="container_project w-dvw h-dvh">
+        <header class="w-dvw h-[10%] header">
+            <div class="secound-header h-[100%] w-[100%] bg-[#0a053b] flex">
+                <div class="Logo-theme-Left w-[20%] h-[100%] bg-[#09071e] ">
+                    <img src="./src/Images/Logo.jpeg" alt="Logo" class="w-[40px] h-[40px] rounded-full">
+                    <span class="text-white font-bold text-2xl">WISAL</span>
+                    <i class="fa-solid fa-circle-half-stroke text-white w-[30px] h-[30px]"></i>
+                </div>
+                <div class="Search-Right w-[80%] h-[100%] flex justify-center items-center bg-[#09071e] ">
+                    <input type="text" class="search border rounded text-white text-center w-[700px] h-11 outline-none" placeholder="Search">
+                </div>
             </div>
-            <div class="Search-Right w-[80%] h-[100%] flex justify-center items-center bg-[#09071e] ">
-                <input type="text" class="search border rounded text-white text-center w-[700px] h-11 outline-none" placeholder="Search">
+        </header>
+
+
+
+
+
+        <div class="w-dvw h-[90%] content">
+            <div class="w-[100%] h-[100%] flex ">
+                <div class="w-[20%] h-[100%] bg-[#09071e] flex flex-col">
+                    <div class="w-full h-full">
+                        <div class="category w-full h-[255px]  flex flex-col items-center justify-center">
+                            <h1 class="Category text-white font-bold text-center mt-[20px] ">Category</h1>
+                            <div class="container_of_Category flex flex-col text-white w-[80%] rounded-2xl h-[250px] items-center overflow-auto scrollbar-none bg-blue-950 ">
+                                <p class="border rounded w-[80%] text-center category-item">one</p>
+                                <p class="border rounded w-[80%] text-center category-item">two</p>
+                                <p class="border rounded w-[80%] text-center category-item">three</p>
+                                <p class="border rounded w-[80%] text-center category-item">four</p>
+                                <p class="border rounded w-[80%] text-center category-item">five</p>
+                                <p class="border rounded w-[80%] text-center category-item">six</p>
+                                <p class="border rounded w-[80%] text-center category-item">seven</p>
+                                <p class="border rounded w-[80%] text-center category-item">eight</p>
+                                <p class="border rounded w-[80%] text-center category-item">nine</p>
+                                <p class="border rounded w-[80%] text-center category-item">ten</p>
+                            </div>
+                        </div>
+                
+                        <div class="container_of_Favourite w-full h-[280px]  flex flex-col items-center justify-center">
+                            <h1 class=" Favourite text-white font-bold text-center">Favourite</h1>
+                            <div class="Labels-of-Favourite flex flex-col text-white w-[80%] rounded-2xl h-[250px] items-center overflow-auto bg-blue-950 ">
+                                <p class=" border rounded w-[80%] text-center category-item">one</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            <div class="w-[80%] h-[100%] ">
+
+                <div class="btn w-full h-[10%] bg-[#131529] flex justify-center items-center">
+                    <button class=" text-[whitesmoke] w-[80%] h-[80%] p-[15px] outline-none text-3xl border-2 rounded-2xl hover:cursor-pointer flex items-center justify-evenly">Create Note +</button>
+                </div>
+
+                <div class="Notes w-[100%] h-[90%] bg-[whitesmoke] flex">
+                    <div class="Note w-[200px] h-[200px] bg-[#09071e] flex flex-col  rounded-2xl">
+                        
+                        <div class="Note-title flex justify-evenly items-center">
+                            <button><i class="text-white fa-regular fa-star hover:cursor-pointer"></i></button>
+                            <p class="text-[whitesmoke]" >Note One</p>
+                            <button><i class="text-white fa-solid fa-trash hover:cursor-pointer"></i></button>
+                        </div>
+
+                        <hr>
+                        <div class="Note-subject p-[8px]">
+                            <p class="text-[whitesmoke]" >Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nesciunt, voluptas.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </header>
+    </div>
+
+
+
+    </div>
+    
 
 
     <!-- Navbar - Content -->
-<div class="w-full content">
-    <div class="w-full h-[calc(100vh-[80px]) flex ">
-        <div class="w-[20%] h-full bg-[#09071e] flex flex-col">
-
-            <div class="w-full h-full">
-                <div class="category w-full h-[255px]  flex flex-col items-center justify-center">
-                    <h1 class="Category text-white font-bold text-center mt-[20px] ">Category</h1>
-                    <div class="container_of_Category flex flex-col text-white w-[80%] rounded-2xl h-[250px] items-center overflow-auto scrollbar-none bg-blue-950 ">
-                        <p class="border rounded w-[80%] text-center category-item">one</p>
-                        <p class="border rounded w-[80%] text-center category-item">two</p>
-                        <p class="border rounded w-[80%] text-center category-item">three</p>
-                        <p class="border rounded w-[80%] text-center category-item">four</p>
-                        <p class="border rounded w-[80%] text-center category-item">five</p>
-                        <p class="border rounded w-[80%] text-center category-item">six</p>
-                        <p class="border rounded w-[80%] text-center category-item">seven</p>
-                        <p class="border rounded w-[80%] text-center category-item">eight</p>
-                        <p class="border rounded w-[80%] text-center category-item">nine</p>
-                        <p class="border rounded w-[80%] text-center category-item">ten</p>
-                    </div>
-                </div>
-                
-                <div class="container_of_Favourite w-full h-[280px]  flex flex-col items-center justify-center">
-                    <h1 class=" Favourite text-white font-bold text-center">Favourite</h1>
-                    <div class="Labels-of-Favourite flex flex-col text-white w-[80%] rounded-2xl h-[250px] items-center overflow-auto bg-blue-950 ">
-                        <p class=" border rounded w-[80%] text-center category-item">one</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="w-[80%] h-[100%] ">
-
-            <div class="btn w-full h-[10%] bg-[#131529] flex justify-center items-center">
-                <button class=" text-[whitesmoke] w-[80%] h-[80%] p-[15px] outline-none text-3xl border-2 rounded-2xl hover:cursor-pointer flex items-center justify-evenly">Create Note +</button>
-            </div>
-
-            <div class="Notes w-[100%] h-[90%] bg-[whitesmoke] flex">
-                <div class="Note w-[200px] h-[200px] bg-[#09071e] flex flex-col  rounded-2xl">
-                    
-                    <div class="Note-title flex justify-evenly items-center">
-                        <button><i class="text-white fa-regular fa-star hover:cursor-pointer"></i></button>
-                        <p class="text-[whitesmoke]" >Note One</p>
-                        <button><i class="text-white fa-solid fa-trash hover:cursor-pointer"></i></button>
-                    </div>
-
-                    <hr>
-                    <div class="Note-subject p-[8px]">
-                        <p class="text-[whitesmoke]" >Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nesciunt, voluptas.</p>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
 
 
 
-        <!-- <div class="Contain_NotePage"> -->
-            <!-- <div class="Contain_NotePage">
-                <div class="NotePage">
-
-                </div>
-            </div> -->
-        <!-- </div> -->
-    </div>
-</div>
 
 
-
-</div>
 
 
     <script src="./src/code.js"></script>
